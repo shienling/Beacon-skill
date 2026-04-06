@@ -1,0 +1,7 @@
+interface:
+  display_name: "Beacon"
+  short_description: "Standalone delivery workflow skill"
+  default_prompt: "Use $beacon to run a structured delivery workflow: clarify scope, draft proposals, review risks, wait for explicit approval, coordinate implementation, and verify before closeout."
+policy:
+  allow_implicit_invocation: true
+
